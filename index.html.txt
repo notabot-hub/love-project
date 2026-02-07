@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Gracypie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating hearts container -->
+    <div class="hearts"></div>
+
+    <div class="card">
+        <!-- PERSONALIZE: Her name -->
+        <h1>Hey My Cutueee</h1>
+
+        <!-- PERSONALIZE: Small intro text -->
+        <p>This is something for you.</p>
+
+        <button onclick="startSurprise()">Touch Me</button>
+
+        <!-- Typing text appears here -->
+        <p id="secret"></p>
+
+        <!-- Music -->
+        <audio id="bgMusic" src="music.mp3"></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
