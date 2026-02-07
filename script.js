@@ -1,5 +1,5 @@
 /* PERSONALIZE: Your love message */
-const message = "My Sunshine, Thanks for existing in my life & being the source of my warmth and peace. Keep mhmm-ing in my ears all my life. And Stay being mine always, my love";
+const message = "My Sunshine, Thanks for existing in my life & being the source of my warmth and peace. Keep mhmm-ing in my ears all my life. And Be mine always, my love. I LOVE YOU";
 
 let index = 0;
 
@@ -43,3 +43,4 @@ function createHearts() {
         }, 7000);
     }, 500);
 }
+
